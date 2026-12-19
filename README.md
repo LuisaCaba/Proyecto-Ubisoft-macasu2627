@@ -26,7 +26,7 @@ proyecto-ubisoft/
 
 | Tecnología | Uso |
 |------------|-----|
-| HTML5      | Estructura y contenido de la página |
+| HTML5      | Estructura y contenido de la página realizado por el profesor |
 | CSS        | Estilos aplicados en línea mediante el atributo `style` |
 
 ## Requisitos
